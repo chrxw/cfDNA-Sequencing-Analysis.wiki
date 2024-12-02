@@ -1,4 +1,4 @@
- Installation
+**Installation
 
 Divided into 3 steps as follows.
 
@@ -60,7 +60,7 @@ Divided into 3 steps as follows.
         conda install bioconda::hmmcopy
         ```
 
-##2. **Prepare the environment for training machine learning models and predicting cancer**
+## 2. **Prepare the environment for training machine learning models and predicting cancer**
 
     Packages used for the machine learning process are as follows:
 
@@ -172,7 +172,7 @@ Divided into 3 steps as follows.
         install.packages("kableExtra")
         ```
 
-##3. **Web application development**
+## 3. **Web application development**
 
     The steps for the web application development process are as follows:
 
