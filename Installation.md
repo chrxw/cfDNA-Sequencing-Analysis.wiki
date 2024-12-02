@@ -2,7 +2,7 @@
 
 Divided into 3 steps as follows.
 
-##1. **Prepare the environment for managing bioinformatics files with Snakemake**
+## 1. **Prepare the environment for managing bioinformatics files with Snakemake**
 
     Installing packages in the environment on a cluster involves the following 9 steps:
 
