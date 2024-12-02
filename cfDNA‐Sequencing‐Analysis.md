@@ -2,13 +2,6 @@
 
 Development of a Web Application for Automated Data Production Pipeline for Next-Generation Sequencing (NGS) Analysis of Cell-Free DNA Using Snakemake and Machine Learning to Predict Pediatric cancer, Enhance Analysis Efficiency, and Advance Personalized Medicine with Early-Stage Cancer Probability.
 
-## Table of Contents
-
-- [Introduction](#introduction)
-- [Limitation](#limitation)
-- [Technologies](#technologies)
-- [Inspiration](#inspiration)
-
 ## Introduction
 
 Pediatric cancer originates from genetic abnormalities present from birth to the age of 15. Early screening and diagnosis before the onset of metastasis significantly enhance treatment prospects and overall therapeutic success. However, the conventional approach of tissue biopsy for precise diagnosis and subsequent treatment presents notable challenges owing to its invasive nature. This is especially pertinent in conditions such as brain cancer, where the procedure carries inherent risks. Presently, the advent of liquid biopsy techniques, such as extracting cell-free DNA (cfDNA) from bodily fluids like blood and cerebrospinal fluid, coupled with Next-Generation Sequencing (NGS), offers a promising avenue for non-invasive early detection and genetic profiling.
