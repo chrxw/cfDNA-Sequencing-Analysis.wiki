@@ -1,3 +1,22 @@
+## Table of Contents
+
+- [Prerequisites](#prerequisites)
+- [Installation](#installation)
+
+## Prerequisites
+
+Before starting the project, the following prerequisites installed:
+
+- [Ubuntu](https://ubuntu.com/) or another Linux OS
+- [Conda](https://conda.org/)
+- [R](https://www.r-project.org/)
+- [Python](https://www.python.org/)
+- [Django](https://www.djangoproject.com/)
+- [Node.js](https://nodejs.org/)
+- [React](https://reactjs.org/)
+- [Vite](https://vitejs.dev/)
+- [Privacy and Data Security](#privacy-and-data-security)
+
 ## Installation
 
 Divided into 3 steps as follows.
