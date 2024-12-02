@@ -6,7 +6,6 @@ Development of a Web Application for Automated Data Production Pipeline for Next
 
 - [Introduction](#introduction)
 - [Limitation](#limitation)
-- [Prerequisites](#prerequisites)
 - [Technologies](#technologies)
 - [Inspiration](#inspiration)
 
@@ -21,20 +20,6 @@ The integration of technology and predictive analytics not only optimizes the an
 
 - The input file must be in fastq format only.
 - Execute each sample.
-
-## Prerequisites
-
-Before starting the project, the following prerequisites installed:
-
-- [Ubuntu](https://ubuntu.com/) or another Linux OS
-- [Conda](https://conda.org/)
-- [R](https://www.r-project.org/)
-- [Python](https://www.python.org/)
-- [Django](https://www.djangoproject.com/)
-- [Node.js](https://nodejs.org/)
-- [React](https://reactjs.org/)
-- [Vite](https://vitejs.dev/)
-- [Privacy and Data Security](#privacy-and-data-security)
 
 ## Technologies
 
