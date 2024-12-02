@@ -186,7 +186,7 @@ Divided into 3 steps as follows.
 
     5. **Deployment**: Deploy the web application using Google Cloud Platform's Cloud Run for scalable serverless execution.
 
-    #### Notes:
+     Notes:
     
     For web application development, there are quite a lot of packages used. It might be better to have separate files for frontend and backend packages. However, here is a brief list:
 
