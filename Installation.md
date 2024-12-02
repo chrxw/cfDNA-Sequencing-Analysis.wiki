@@ -1,8 +1,8 @@
-## **Installation
+## Installation
 
 Divided into 3 steps as follows.
 
-## 1. **Prepare the environment for managing bioinformatics files with Snakemake**
+1. **Prepare the environment for managing bioinformatics files with Snakemake**
 
     Installing packages in the environment on a cluster involves the following 9 steps:
 
@@ -60,7 +60,7 @@ Divided into 3 steps as follows.
         conda install bioconda::hmmcopy
         ```
 
-## 2. **Prepare the environment for training machine learning models and predicting cancer**
+2. **Prepare the environment for training machine learning models and predicting cancer**
 
     Packages used for the machine learning process are as follows:
 
@@ -172,7 +172,7 @@ Divided into 3 steps as follows.
         install.packages("kableExtra")
         ```
 
-## 3. **Web application development**
+3. **Web application development**
 
     The steps for the web application development process are as follows:
 
@@ -186,7 +186,7 @@ Divided into 3 steps as follows.
 
     5. **Deployment**: Deploy the web application using Google Cloud Platform's Cloud Run for scalable serverless execution.
 
-     Notes:
+    #### Notes:
     
     For web application development, there are quite a lot of packages used. It might be better to have separate files for frontend and backend packages. However, here is a brief list:
 
