@@ -1,4 +1,4 @@
-# **Welcome to the Integrating Snakemake Workflow with Advanced Fragmentomics Features for Next-Generation Sequencing Analysis of Cell-Free DNA Identifies Actionable Insights wiki (cfDNA-Sequencing-Analysis)**
+# **Welcome to the Integrating Snakemake Workflow with Advanced Fragmentomics Features for Next-Generation Sequencing Analysis of Cell-Free DNA Identifies Actionable Insights wiki**
 
 Development of a Web Application for Automated Data Production Pipeline for Next-Generation Sequencing (NGS) Analysis of Cell-Free DNA Using Snakemake and Machine Learning to Predict Pediatric cancer, Enhance Analysis Efficiency, and Advance Personalized Medicine with Early-Stage Cancer Probability.
 
