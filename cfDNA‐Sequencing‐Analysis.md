@@ -60,4 +60,6 @@ Frontend design inspired by [Galaxy](https://usegalaxy.org/) and [EPI2ME](https:
 ## Privacy and Data Security
 Certain source code files within this project cannot be shared because the project involves the collection of actual circulating cell-free DNA (cfDNA) data from patients, which constitutes sensitive personal information. However, we can provide a comprehensive explanation of the web application's functionality based on the available source code.
 
-`_Note: The web interface was developed to support the project during its initial phase. However, it is no longer maintained or actively supported. Nonetheless, it is important to note that the source code for running Snakemake remains fully functional and can be utilized independently of the web interface. This ensures the project's core functionalities are preserved and accessible for continued use._`
+***
+
+_Note: The web interface was developed to support the project during its initial phase. However, it is no longer maintained or actively supported. Nonetheless, it is important to note that the source code for running Snakemake remains fully functional and can be utilized independently of the web interface. This ensures the project's core functionalities are preserved and accessible for continued use._
