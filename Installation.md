@@ -1,8 +1,3 @@
-## Table of Contents
-
-- [Prerequisites](#prerequisites)
-- [Installation](#installation)
-
 ## Prerequisites
 
 Before starting the project, the following prerequisites installed:
