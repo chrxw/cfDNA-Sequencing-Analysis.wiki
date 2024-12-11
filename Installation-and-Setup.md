@@ -10,7 +10,6 @@ Before starting the project, the following prerequisites installed:
 - [Node.js](https://nodejs.org/)
 - [React](https://reactjs.org/)
 - [Vite](https://vitejs.dev/)
-- [Privacy and Data Security](#privacy-and-data-security)
 
 ## Installation
 
