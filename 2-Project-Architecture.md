@@ -8,8 +8,8 @@
 
 
 # Technologies Used
-* **Data Management:**
-* **Machine Learning:**
+* **Data Management:** Snakemake Python 
+* **Machine Learning:** Ramdomforest
 * **Frontend:** React
 * **Backend:** Django
 * **Database:** PostgreSQL
