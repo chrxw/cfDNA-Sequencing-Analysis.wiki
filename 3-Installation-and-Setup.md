@@ -195,7 +195,7 @@ Prepare for training machine learning models and predicting cancer
 
 ### 3. **Web Application**
 
-    * install Dependency:
+  * install Dependency:
     * Frontend
     * cd frontend
     * npm install
