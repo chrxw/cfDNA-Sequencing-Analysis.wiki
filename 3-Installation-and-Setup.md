@@ -15,53 +15,73 @@ Before starting the project, the following prerequisites installed:
 
 Divided into 3 steps as follows.
 
-1. **Snakemake Workflow**
+### 1. **Snakemake Workflow**
 
-     The cfDNA analysis pipeline uses Conda for package management. Set up the Conda environment as follows:
+* The cfDNA analysis pipeline uses Conda for package management. Set up the Conda environment as follows:
+
      ```bash
+
      # Clone the ichorCNA repository
      $ git clone https://github.com/broadinstitute/ichorCNA.git
+
      ```
+
      Creating a Conda Environment with Required Packages
+
      ```bash
      Create environment with r-base and ichorCNA
      $ conda create --name env r-base bioconda::r-ichorcna=0.3.2
      $ conda activate env
      ```
+
      Install R devtools
+
      ```bash
      $ conda install conda-forge::r-devtools
      ```
+
      Install Snakemake for workflow management
+
      ```bash
      $ conda install bioconda::snakemake
      ```
+
      Install FastQC for quality control
+
      ```bash
      $ conda install bioconda::fastqc
      ```
+
      Install BWA for read alignment
+
      ```bash
      $ conda install bioconda::bwa
      ```
+
      Install SAMtools for data manipulation
+
      ```bash
      $ conda install bioconda::samtools
      ```
+
      Install Picard for high-throughput data manipulation
+
      ```bash
      $ conda install bioconda::picard
      ```
+
      Install HMMcopy for copy number analysis
+
      ```bash
      $ conda install bioconda::hmmcopy
      ```
+
 This command will start the workflow according to the instructions defined in the Snakefile, enabling automated cfDNA sequencing analysis for pediatric cancer samples.
 
 
-2. **Prepare the environment for training machine learning models and predicting cancer**
+### 2. **Prepare the environment for training machine learning models and predicting cancer**
 
-    Packages used for the machine learning process are as follows:
+* Packages used for the machine learning process are as follows:
 
     1. Install [cfdnakit](https://github.com/Pitithat-pu/cfdnakit) for length analysis and Copy-number Alteration (CNA) of cfDNA (circulating free DNA):
 
@@ -171,7 +191,7 @@ This command will start the workflow according to the instructions defined in th
         install.packages("kableExtra")
         ```
 
-3. **Web Application**
+### 3. **Web Application**
 
     * install Dependency:
     * Frontend
