@@ -15,63 +15,49 @@ Before starting the project, the following prerequisites installed:
 
 Divided into 3 steps as follows.
 
-1. **Prepare the environment for managing bioinformatics files with Snakemake**
+1. **Snakemake Workflow**
 
-    Installing packages in the environment on a cluster involves the following 9 steps:
+     The cfDNA analysis pipeline uses Conda for package management. Set up the Conda environment as follows:
+     ```bash
+     # Clone the ichorCNA repository
+     $ git clone https://github.com/broadinstitute/ichorCNA.git
+     ```
+     Creating a Conda Environment with Required Packages
+     ```bash
+     Create environment with r-base and ichorCNA
+     $ conda create --name env r-base bioconda::r-ichorcna=0.3.2
+     $ conda activate env
+     ```
+     Install R devtools
+     ```bash
+     $ conda install conda-forge::r-devtools
+     ```
+     Install Snakemake for workflow management
+     ```bash
+     $ conda install bioconda::snakemake
+     ```
+     Install FastQC for quality control
+     ```bash
+     $ conda install bioconda::fastqc
+     ```
+     Install BWA for read alignment
+     ```bash
+     $ conda install bioconda::bwa
+     ```
+     Install SAMtools for data manipulation
+     ```bash
+     $ conda install bioconda::samtools
+     ```
+     Install Picard for high-throughput data manipulation
+     ```bash
+     $ conda install bioconda::picard
+     ```
+     Install HMMcopy for copy number analysis
+     ```bash
+     $ conda install bioconda::hmmcopy
+     ```
+This command will start the workflow according to the instructions defined in the Snakefile, enabling automated cfDNA sequencing analysis for pediatric cancer samples.
 
-    1. Clone the [ichorCNA repository](https://github.com/broadinstitute/ichorCNA):
-
-        ```sh
-        git clone https://github.com/broadinstitute/ichorCNA.git
-        ```
-
-    2. Create a conda environment with r-base and ichorCNA:
-
-        ```sh
-        conda create --name env1 r-base bioconda::r-ichorcna=0.3.2
-        ```
-
-    3. Install the [R devtools package](https://devtools.r-lib.org/):
-
-        ```sh
-        conda install conda-forge::r-devtools
-        ```
-
-    4. Install [Snakemake](https://snakemake.readthedocs.io/en/stable/) for workflow management:
-
-        ```sh
-        conda install bioconda::snakemake
-        ```
-
-    5. Install [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) for quality control of sequencing data:
-
-        ```sh
-        conda install bioconda::fastqc
-        ```
-
-    6. Install [BWA](https://github.com/lh3/bwa) for aligning sequencing reads:
-
-        ```sh
-        conda install bioconda::bwa
-        ```
-
-    7. Install [SAMtools](https://github.com/samtools/samtools) for manipulating sequencing data:
-
-        ```sh
-        conda install bioconda::samtools
-        ```
-
-    8. Install [Picard](https://broadinstitute.github.io/picard/) for manipulating high-throughput sequencing data:
-
-        ```sh
-        conda install bioconda::picard
-        ```
-
-    9. Install [HMMcopy](https://anaconda.org/bioconda/hmmcopy) for analyzing copy number variations:
-
-        ```sh
-        conda install bioconda::hmmcopy
-        ```
 
 2. **Prepare the environment for training machine learning models and predicting cancer**
 
@@ -185,19 +171,56 @@ Divided into 3 steps as follows.
         install.packages("kableExtra")
         ```
 
-3. **Web application development**
+3. **Web Application**
 
-    The steps for the web application development process are as follows:
+    * install Dependency:
+    * Frontend
+    * cd frontend
+    * npm install
+    * Backend
+    * cd backend
+    * pip install -r requirements.txt
 
-    1. **Create a Database**: Set up [PostgreSQL](https://www.postgresql.org/) for storing and managing bioinformatics data and application metadata.
+* Running Snakemake (Configuration and Execution)
+   1. Configuration
+      Before running the pipeline, ensure the configuration files are set up properly.
+      Input Files: Specify the paths to your cfDNA sequence files (.fastq) in the *sample.yml* file.
+      Example *sample.yml* format:
+      ```yaml
+      samples_config:
+      PATIENTS: '1LB-008P-01' #Patient ID
+      PLASMAS: 'plasma-01' #Plasma ID
+      SAMPLES: ['1LB-008P-01'] #Sample ID of Patient
+      PAIRED: ['R1', 'R2'] #Paired-end sequencing
+      directory_fastq: 'path/to/input'
+      directory_output: 'path/to/output'
+      ```
 
-    2. **Create a Cloud Storage** (optional): Use [Google Cloud Storage](https://cloud.google.com/storage?hl=th) for storing large bioinformatics datasets.
+      Pipeline Parameters: Set variables for tools like ichorCNA in the *config.yml* file.
+      Example *config.yml* format:
+      ```yaml
+      ## Wig params ##
+      chrs: chr1,chr2,chr3,chr4,chr5,chr6,chr7,chr8,chr9,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22,chrX
+      binSize:  1000000 
+      ## ichorCNA params ##
+      ichorCNA_rscript:  /path/to/ichorCNA/scripts/runIchorCNA.R
+      ichorCNA_ploidy:  c(2,3)
+      ichorCNA_normal: c(0.5,0.6,0.7,0.8,0.9,0.95)
+      ```
 
-    3. **Create a Backend**: Use Django for developing the backend, managing APIs, and handling server-side logic.
+      After setting up all the configuration files, specify the directory of the configuration file in snakemake.smk to define the file to be used for running the workflow.
+      ```bash
+      configfile: "/Path/to/config/config.yml"
+      configfile: "/Path/to/config/sample.yml"
+      ```
 
-    4. **Create a Frontend**: Use React for developing the frontend, creating dynamic and interactive user interfaces.
+   2. Execution
+      Navigate to the directory containing your Snakefile and execute the pipeline with the following commands:
+      ```bash
+      $ snakemake -s snakemake.smk --cores <number_of_cores>
+      ```
+      Replace <number_of_cores> with the number of CPU cores you want to use.
 
-    5. **Deployment**: Deploy the web application using Google Cloud Platform's Cloud Run for scalable serverless execution.
 
      Notes:
     
