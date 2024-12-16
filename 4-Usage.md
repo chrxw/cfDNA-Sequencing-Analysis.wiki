@@ -1,5 +1,5 @@
-Running Snakemake (Configuration and Execution)
-1. Configuration
+# Snakemake (Configuration and Execution)
+ 1. Configuration
 Before running the pipeline, ensure the configuration files are set up properly.
 Input Files:
 Specify the paths to your cfDNA sequence files (.fastq) in the *sample.yml* file.
@@ -13,7 +13,7 @@ samples_config:
   directory_fastq: 'path/to/input'
   directory_output: 'path/to/output'
 ```
-Pipeline Parameters:
+   Pipeline Parameters:
 Set variables for tools like ichorCNA in the *config.yml* file.
 Example *config.yml* format:
 ```yaml
@@ -31,3 +31,6 @@ Navigate to the directory containing your Snakefile and execute the pipeline wit
 $ snakemake -s snakemake.smk --cores <number_of_cores>
 ```
 Replace <number_of_cores> with the number of CPU cores you want to use.
+
+# Machine learning
+# Web application
