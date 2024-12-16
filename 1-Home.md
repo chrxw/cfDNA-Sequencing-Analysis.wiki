@@ -9,6 +9,21 @@ An Automated Data Production Pipeline for Next-Generation Sequencing (NGS) Analy
 4. To develop and implement a Web Application for the Automated Data Production Pipeline and Cancer Prediction analysis.
 
 # Key Features
+1. Cancer Prediction Tool
+
+* Uses Snakemaker to analyze cfDNA data and provide cancer probability predictions.
+* Capable of processing large datasets efficiently for rapid results.
+
+2. Analyzing Input Files
+
+* Reads uploaded files FASTQ format.
+* Predicts cancer using FASTQ data via Machine Learning models.
+* Displays results in a binary classification format (e.g., cancer/no cancer).
+* Protects personal data in compliance with PDPA (Personal Data Protection Act).
+
+3.Downloading Analytical Results
+* Bioinformatic files generated after each step of data processing, such as BAM and SAM files.
+* Prediction result files, such as PDF or TSV files.
 
 
 # Limitations
