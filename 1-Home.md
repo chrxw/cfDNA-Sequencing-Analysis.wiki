@@ -11,7 +11,7 @@ An Automated Data Production Pipeline for Next-Generation Sequencing (NGS) Analy
 # Key Features
 1. Cancer Prediction Tool
 
-* Uses Snakemaker to analyze cfDNA data and provide cancer probability predictions.
+* Uses Snakemake to analyze cfDNA data and provide cancer probability predictions.
 * Capable of processing large datasets efficiently for rapid results.
 
 2. Analyzing Input Files
