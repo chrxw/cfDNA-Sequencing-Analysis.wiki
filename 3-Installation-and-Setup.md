@@ -79,9 +79,9 @@ Divided into 3 steps as follows.
 This command will start the workflow according to the instructions defined in the Snakefile, enabling automated cfDNA sequencing analysis for pediatric cancer samples.
 
 
-<h3 id="prepare-env">2. <strong>Prepare the environment</strong> for training machine learning models and predicting cancer</h3>
+### 2. **Prepare the environment**
 
-
+Prepare for training machine learning models and predicting cancer
 
 * Packages used for the machine learning process are as follows:
 
