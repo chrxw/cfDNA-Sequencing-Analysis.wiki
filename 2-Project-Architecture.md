@@ -8,11 +8,11 @@
 
 
 # Technologies Used
-* **Data Management:** Snakemake Python 
-* **Machine Learning:** Ramdomforest
-* **Frontend:** React
-* **Backend:** Django
-* **Database:** PostgreSQL
+* **Data Management:** [Snakemake](https://snakemake.readthedocs.io/en/stable/) [Python](https://www.python.org/) 
+* **Machine Learning:** [Ramdomforest](https://cran.r-project.org/web/packages/randomForest/randomForest.pdf)
+* **Frontend:** [React](https://reactjs.org/)
+* **Backend:** [Django](https://www.djangoproject.com/)
+* **Database:** [PostgreSQL](https://www.postgresql.org/)
 
 # Development Environment
 
