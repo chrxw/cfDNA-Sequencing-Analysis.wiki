@@ -1,5 +1,9 @@
 # Snakemake (Configuration and Execution)
- 1. Configuration
+1. Git Clone
+```bash
+git clone https://github.com/chrxw/cfDNA-Sequencing-Analysis.git
+```
+2. Configuration
 Before running the pipeline, ensure the configuration files are set up properly.
 Input Files:
 Specify the paths to your cfDNA sequence files (.fastq) in the *sample.yml* file.
@@ -25,7 +29,13 @@ ichorCNA_rscript:  /path/to/ichorCNA/scripts/runIchorCNA.R
 ichorCNA_ploidy:  c(2,3)
 ichorCNA_normal: c(0.5,0.6,0.7,0.8,0.9,0.95)
 ```
-2. Execution
+After configuring the config files, specify the paths of both config files in the Snakemake code.
+```yaml
+configfile: "/path/to/config.yml"
+configfile: "/path/to/sample.yml"
+```
+
+3. Execution
 Navigate to the directory containing your Snakefile and execute the pipeline with the following commands:
 ```bash
 $ snakemake -s snakemake.smk --cores <number_of_cores>
