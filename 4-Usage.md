@@ -29,7 +29,7 @@ ichorCNA_rscript:  /path/to/ichorCNA/scripts/runIchorCNA.R
 ichorCNA_ploidy:  c(2,3)
 ichorCNA_normal: c(0.5,0.6,0.7,0.8,0.9,0.95)
 ```
-After configuring the config files, specify the paths of both config files in the Snakemake.smk file.
+After configuring the config files, specify the paths of both config files in the *Snakemake.smk* file.
 ```yaml
 configfile: "/path/to/config.yml"
 configfile: "/path/to/sample.yml"
