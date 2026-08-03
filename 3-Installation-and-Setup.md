@@ -17,67 +17,48 @@ Divided into 3 steps as follows.
 
 ### 1. **Snakemake Workflow**
 
-* The cfDNA analysis pipeline uses Conda for package management. Set up the Conda environment as follows:
+The cfDNA sequencing analysis pipeline uses **Conda** for package management. Follow the steps below to install all required software.
 
-     ```bash
+* Clone the repository
 
-     # Clone the ichorCNA repository
-     $ git clone https://github.com/broadinstitute/ichorCNA.git
+```bash
+git clone https://github.com/chrxw/cfDNA-Sequencing-Analysis.git
+cd cfDNA-Sequencing-Analysis
+```
 
-     ```
+* Create the Conda environment
 
-     Creating a Conda Environment with Required Packages
+The repository includes a preconfigured Conda environment (`fullenv_automate_pipeline.yml`) containing all required dependencies, including **R**, **ichorCNA**, **Snakemake**, **FastQC**, **BWA**, **SAMtools**, **Picard**, **HMMcopy**, and other required packages.
 
-     ```bash
-     Create environment with r-base and ichorCNA
-     $ conda create --name env r-base bioconda::r-ichorcna=0.3.2
-     $ conda activate env
-     ```
+```bash
+conda env create -f Snakemake_Update/fullenv_automate_pipeline.yml
+```
 
-     Install R devtools
+If you wish to create the environment with a different name:
 
-     ```bash
-     $ conda install conda-forge::r-devtools
-     ```
+```bash
+conda env create -f Snakemake_Update/fullenv_automate_pipeline.yml -n cfdna_pipeline
+```
 
-     Install Snakemake for workflow management
+* Activate the environment
 
-     ```bash
-     $ conda install bioconda::snakemake
-     ```
+```bash
+conda activate fullenv_automate_pipeline
+```
 
-     Install FastQC for quality control
+> **Note:** If you created the environment with a custom name, replace `fullenv_automate_pipeline` with your chosen environment name.
 
-     ```bash
-     $ conda install bioconda::fastqc
-     ```
+* Verify the installation
 
-     Install BWA for read alignment
+```bash
+snakemake --version
+bwa
+samtools --version
+fastqc --version
+R --version
+```
 
-     ```bash
-     $ conda install bioconda::bwa
-     ```
-
-     Install SAMtools for data manipulation
-
-     ```bash
-     $ conda install bioconda::samtools
-     ```
-
-     Install Picard for high-throughput data manipulation
-
-     ```bash
-     $ conda install bioconda::picard
-     ```
-
-     Install HMMcopy for copy number analysis
-
-     ```bash
-     $ conda install bioconda::hmmcopy
-     ```
-
-This command will start the workflow according to the instructions defined in the Snakefile, enabling automated cfDNA sequencing analysis for pediatric cancer samples.
-
+Once the environment has been successfully activated, all required software for the pipeline is available.
 
 ### 2. **Prepare the environment**
 
